@@ -19,3 +19,14 @@ Game Loop Mechanics: Protikhane 60 FPS frame calculation chalu rakha.
 Dynamic Vector Graphics: Pixel location math handle kore image chharai modern premium look rendering kora.
 
 Physics Matrix & Collisions: Bounding box rect logic use kore bullet ar alien-er burst code handle kora.
+
+
+গেমটিকে আরও প্রো-লেভেলে নিয়ে যাওয়ার জন্য আমি কোডটিতে ৪টি মেজর আপডেট করে দিয়েছি:
+
+ডাইনামিক লেভেল সিস্টেম (Level 1 থেকে Level 3+): স্কোর বাড়ার সাথে সাথে ব্যাকগ্রাউন্ডের স্টারের স্পিড এবং এলিয়েনদের স্পিড বাড়বে। স্ক্রিনের উপরে বড় করে লেভেল ট্র্যাক দেখাবে।
+
+জিগ-জ্যাগ ও ডেঞ্জারাস এনিমি মুভমেন্ট: লেভেল বাড়লে এনিমিরা শুধু সোজা নামবে না, সাইন ওয়েভ (math.sin) ফলো করে ডানে-বামে দুলতে দুলতে নিচে নামবে।
+
+পার্টিকেল এক্সপ্লোশন ইফেক্ট (Explosion): বুলেট দিয়ে কোনো এলিয়েনকে হিট করলে হলুদ-কমলা রঙের ছোট ছোট কণা চারিদিকে ছিটকে যাবে (ভিজুয়ালি অনেক ইউনিক লাগবে)।
+
+৩টি হার্ট লাইফ সিস্টেম (Player Lives): একবার টাচ করলেই গে
